@@ -3,9 +3,9 @@ ul { list-style-image: none; }
 ul ul { list-style-image: none; }
 
 /* HEADER */
-#topMenuContainer { background: #3B4A59; }
+#topMenuContainer { background: none; }
 
-#mainMenu { background: #2D5276; }
+#mainMenu { background: none; }
 #mainMenu a { background: none; }
 
 
@@ -16,4 +16,4 @@ ul ul { list-style-image: none; }
 
 
 /* FOOTER */
-#footer { background: #0A1725; }
+#footer { background: none; }
