@@ -1,4 +1,4 @@
-body { display: flex; justify-content: center; align-items: center; min-width: 1000px; min-height: 100vh; max-width: 100%; max-height: 100%; margin: 0px; text-align: center; font-family: Arial, Helvetica, sans-serif; font-size: 13px; color: #4c566c; background: url(../images/starfield.gif) fixed repeat, #000000; }
+body { display: flex; justify-content: center; align-items: center; min-width: 1000px; min-height: 100vh; max-width: 100%; max-height: 100%; margin: 0px; text-align: center; font-family: Arial, Helvetica, sans-serif; font-size: 13px; color: #4c566c; background: url(../images/starfield.gif) fixed repeat, url(../images/starfield-static.gif) fixed repeat, url(../images/backgroundStripes.gif) fixed repeat, #000000; }
 h1 { font-size: 20px; letter-spacing: 1px; font-family: 'Orbitron', sans-serif; }
 h2 { font-size: 16px; letter-spacing: 1px; font-family: 'Orbitron', sans-serif; }
 a { font-size: 13px; letter-spacing: 1px; font-family: 'Orbitron', sans-serif; text-decoration: none; }
