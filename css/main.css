@@ -81,7 +81,7 @@ img { border: none; }
 #middleColumn { z-index: 3; padding: 15px; }
 .article { clear: both; }
 .article h1 { text-align: left; }
-.articleBody { min-height: 380px; padding: 0px 10px; line-height: 30px; text-align: center; }
+.articleBody { min-height: 400px; padding: 0px 10px; line-height: 30px; text-align: center; }
 .articleInfo { padding: 0px 30px; }
 .articleAuthor { float: left; }
 .articleAuthor span { font-style: italic; text-shadow: 0px 0px 5px #04D9FF; }
@@ -89,7 +89,7 @@ img { border: none; }
 
 .profile { clear: both; }
 .profile h1 { text-align: left; margin: 0px; padding-left: 25px; }
-.profileBody { min-height: 380px; padding: 0px 10px; padding-bottom: 1px; line-height: 30px; text-align: center; }
+.profileBody { min-height: 400px; padding: 0px 10px; padding-bottom: 1px; line-height: 30px; text-align: center; }
 
 #shape { width: 40px; height: 40px; background: #000000; clip-path: polygon( 9% 26.25%, 9% 73.75%, 50% 97.5%, 91% 73.75%, 91% 26.25%, 50% 2.5% ); animation: spin 1s linear infinite; }
 
