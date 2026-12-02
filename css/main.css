@@ -13,6 +13,8 @@ ul { padding-inline-start: 40px; text-align: justify; list-style-image: url(../i
 ul ul { list-style-image: url(../images/bullet2.png); }
 
 img { border: none; }
+audio{ width: stretch; }
+
 
 @view-transition { navigation: auto; }
 ::view-transition-group(root) { animation-delay: 0.3s; animation-direction: 1s; }
@@ -116,6 +118,8 @@ img { border: none; }
 /* FOOTER */
 #footer { height: 125px; width: stretch; position: relative; text-align: center; background: url(../images/footer_bg.png) top repeat-x; clear: both; }
 .footer { position: fixed; width: 100%; height: 100%; background: #00009f96; }
+
+#audioPlayer { position: fixed; bottom: 15px; right: 15px; z-index: 1000; width: 300px; }
 
 #bottomMenu { margin-top: 40px; }
 #bottomMenuContainer {  }
