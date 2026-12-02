@@ -119,7 +119,7 @@ audio{ width: stretch; }
 #footer { height: 125px; width: stretch; position: relative; text-align: center; background: url(../images/footer_bg.png) top repeat-x; clear: both; }
 .footer { position: fixed; width: 100%; height: 100%; background: #00009f96; }
 
-#audioPlayer { position: fixed; bottom: 15px; right: 15px; z-index: 1000; width: 300px; }
+#player { position: fixed; bottom: 15px; right: 15px; z-index: 1000; width: 300px; }
 
 #bottomMenu { margin-top: 40px; }
 #bottomMenuContainer {  }
